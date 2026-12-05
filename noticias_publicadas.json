@@ -1630,6 +1630,41 @@
       "resumen": "Si eres de los inversores que busca un extra de efectivo, los próximos meses vienen cargados. Entre diciembre y principios de enero, las empresas españolas repartirán más de 4.000 millones de euros en dividendos. Es una época donde empresas como Unicaja, Banco Sabadell, Enagás o Viscofan pasan por caja para remunerar a sus accionistas. Es importante recordar que no basta con tener las acciones, hay que conocer las fechas. Por ejemplo, el Banco Sabadell reparte 0,07 euros brutos por acción el 29 de diciembre, pero hay que tener los títulos antes del 24. Unicaja, por su parte, abona 0,064 euros ",
       "fuente": "Expansión",
       "url": "https://www.expansion.com/mercados/2026/12/05/caza-4-000-millones-dividendos-llegan.html"
+    },
+    {
+      "fecha": "2026-12-05",
+      "titular": "Wall Street no está tan caro como parece: la nueva forma de medirlo",
+      "resumen": "Durante años, muchos expertos han señalado que la bolsa estadounidense estaba peligrosamente sobrevalorada, basándose en un indicador clásico llamado PER de Shiller, que compara los precios con los beneficios medios de la última década. Según este cálculo, el mercado cotiza a unas 40 veces beneficios, lo que sugiere que los precios están muy inflados. Sin embargo, una investigación reciente del economista de la Reserva Federal, Dino Palazzo, sugiere que estamos midiendo mal la realidad. Su modelo ajustado, bautizado como CAPE-H, propone una lectura distinta al tener en cuenta un cambio fundame",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/bolsa/por-que-ha-fallado-el-predictor-mas-famoso-del-mercado-de-valores--24382842.html"
+    },
+    {
+      "fecha": "2026-12-05",
+      "titular": "La banca ante un reto millonario: proteger tus ahorros de los ordenadores cuánticos",
+      "resumen": "Si pensabas que los problemas de seguridad de los bancos se limitaban a los intentos de *phishing* o virus informáticos, prepárate para un cambio de escala. La banca internacional se enfrenta a una carrera contrarreloj para actualizar sus sistemas ante el avance de la computación cuántica, una tecnología que, en el futuro, podría tener la capacidad de romper los sistemas de cifrado actuales que protegen tus cuentas y transacciones. No es una amenaza que vaya a materializarse mañana, pero los supervisores europeos, incluidos el BCE y el Banco de España, han empezado a presionar a las entidades ",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/empresas/banca/2026/12/05/banca-duplicara-inversion-ciberseguridad-avance-ia.html"
+    },
+    {
+      "fecha": "2026-12-05",
+      "titular": "Bank of America pone en duda la rentabilidad de la inteligencia artificial",
+      "resumen": "La euforia por la inteligencia artificial se ha topado con un muro de realidad. Bank of America ha publicado un informe donde advierte que la bolsa europea podría sufrir una caída del 10% de cara a finales de 2027, situando al índice Stoxx 600 en 570 puntos. El motivo principal es una pregunta que empieza a inquietar a los gestores: ¿está generando la IA suficientes ingresos como para justificar las inversiones astronómicas en centros de datos y chips? La respuesta, según el banco, empieza a ser preocupante. Se está observando una fuerte competencia entre proveedores de modelos de lenguaje, lo",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/bolsa/bofa-ve-un-riesgo-de-caida-del-10-para-la-bolsa-europea-y-situa-al-stoxx-600-en-570-puntos-para-finales-de-2027--24376068.html"
+    },
+    {
+      "fecha": "2026-12-05",
+      "titular": "Un consorcio español toma los mandos de Burger King",
+      "resumen": "Burger King España cambia de manos. Un consorcio liderado por su actual presidente, Gregorio Jiménez, ha cerrado la compra de Restaurant Brands Europe (RBE) —la matriz que gestiona Burger King y Popeyes en España y otros mercados— a la gestora británica Cinven. La valoración total de la operación asciende a 2.300 millones de euros, consolidándose como una de las mayores adquisiciones en el sector de la restauración en nuestro país. Lo interesante de este movimiento es la composición del nuevo accionariado, que refleja una apuesta clara por la continuidad y el crecimiento local. Junto a Gregori",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/empresas/2026/12/04/peninsula-capital-entra-capital-burger-king-espana-15.html"
+    },
+    {
+      "fecha": "2026-12-05",
+      "titular": "El mercado laboral de EE. UU. se frena: ¿qué significa para tus ahorros?",
+      "resumen": "Estados Unidos ha registrado un dato muy inusual: la economía destruyó 6.000 empleos en noviembre, frente a los 90.000 que se esperaban. Aunque la tasa de paro bajó al 4%, este desplome en la creación de puestos de trabajo supone una sorpresa que ha puesto en alerta a los inversores. ¿Por qué es relevante financieramente? Los tipos de interés que marca la Reserva Federal (Fed) dependen en gran medida de la salud del empleo. Un mercado laboral muy fuerte (mucha creación de puestos) suele presionar la inflación al alza, obligando a la Fed a mantener los tipos altos para enfriar la economía. Al v",
+      "fuente": "Bolsamanía",
+      "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-caidas-desplome-futuros-wall-street-openai--24374608.html"
     }
   ]
 }
