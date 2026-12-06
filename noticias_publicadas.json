@@ -1707,6 +1707,48 @@
       "resumen": "El mercado automovilístico español está cambiando a una velocidad de vértigo. Si en 2017 teníamos 49 marcas operativas, para 2027 superaremos las 100, y la mitad de ellas serán de origen chino. Según los datos de la patronal Faconauto, marcas como BYD, Omoda o Xiaomi están ganando un terreno enorme: ya suponen casi el 20% de las ventas en España y su peso en el canal de particulares, donde se toman las decisiones de compra más rentables, roza ya el 27%. Este cambio no es solo estético; es una transformación logística. Las marcas chinas ya gestionan cerca de 1.300 puntos de venta en nuestro paí",
       "fuente": "Expansión",
       "url": "https://www.expansion.com/empresas/motor/2026/12/04/espana-superara-100-marcas-coches-2027-doble-2017-mitad-seran-chinas.html"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titular": "El mercado laboral de EE. UU. sorprende con una destrucción de empleo",
+      "resumen": "La economía estadounidense ha registrado un dato insólito: destruyó 6.000 empleos en noviembre, frente a los 90.000 que los analistas esperaban. Aunque la tasa de paro bajó al 4%, este desplome en la creación de puestos de trabajo ha activado las alertas en los mercados financieros. Para entender por qué esto importa tanto, hay que recordar que los tipos de interés que marca la Reserva Federal (Fed) actúan como el «precio del dinero». Cuando el mercado laboral es muy robusto, existe el riesgo de que la inflación se dispare, lo que obliga a la Fed a mantener los tipos elevados para enfriar la e",
+      "fuente": "Finanzas.com",
+      "url": "https://www.finanzas.com/ibex-35/ibex-35-salva-semana-pese-caidas-tecnologicas-bitcoin.html"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titular": "Bitcoin bajo presión: ¿qué significa perder la barrera de los 52.000 dólares?",
+      "resumen": "El bitcoin ha sufrido una caída significativa, perdiendo la marca de los 52.000 dólares tras conocerse advertencias sobre los riesgos que la computación cuántica podría suponer para la criptografía tradicional. Es fundamental explicar que no se trata de un ataque inminente, sino de una vulnerabilidad teórica: la tecnología que protege las firmas digitales del protocolo Bitcoin, llamada criptografía de curva elíptica, podría ser descifrada en el futuro por ordenadores cuánticos suficientemente potentes. Financieramente, el bitcoin ha caído por debajo de su «precio realizado», que se sitúa en lo",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/criptodivisas/bitcoin-perfora-su-precio-realizado-que-significa-que-haya-caido-por-debajo-de-los-52423-dolares--24378000.html"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titular": "Inditex y Endesa: las apuestas estratégicas de Bankinter para el cierre de año",
+      "resumen": "El equipo de análisis de Bankinter ha renovado su lista de favoritos en la bolsa española incorporando a Inditex y Endesa. Estos cambios buscan un equilibrio entre la resistencia del consumo y la previsibilidad de los ingresos regulados. En el caso de Inditex, los analistas destacan la resiliencia de su modelo de negocio. A pesar de los mayores costes logísticos por la inestabilidad geopolítica —que obliga a reconfigurar rutas constantemente— y un entorno adverso por tipos de cambio (que afecta a sus beneficios al convertir ingresos internacionales a euros), la empresa mantiene ventas crecient",
+      "fuente": "Bolsamanía",
+      "url": "https://www.bolsamania.com/noticias/mercados/inditex-endesa-lista-acciones-espanolas-favoritas-bankinter-recta-final-ano--24363780.html"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titular": "El mercado laboral español: estacionalidad y el impacto de los nuevos contratos",
+      "resumen": "España se prepara para una campaña de Navidad con 588.000 contratos previstos, un 9,1% más que el año pasado, en lo que supone el mejor registro de los últimos seis años. Sin embargo, detrás de este optimismo conviven señales mixtas: el empleo ha caído en 11.036 afiliados durante noviembre, el mejor dato en cuatro años, pero el paro ha descendido menos de lo esperado. Una de las claves económicas de este periodo es la regularización masiva de inmigrantes (cerca de 1,2 millones de personas), que está influyendo en las cifras oficiales. Por un lado, la incorporación de este colectivo impulsa la ",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/04/empleo-enfila-navidad-record-600-000-nuevos-contratos.html"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titular": "Telefónica presiona al regulador: las consecuencias para la competencia",
+      "resumen": "Telefónica ha solicitado formalmente un aumento en las tarifas mayoristas que cobra a sus competidores por el uso de su red de fibra óptica, conocidas técnicamente como tarifas MARCo. Este movimiento, si obtiene el visto bueno de la Comisión Nacional de los Mercados y la Competencia (CNMC), podría cambiar radicalmente las reglas de juego en el sector de las telecomunicaciones en España. Para entender por qué esto importa financieramente, debemos mirar el modelo de negocio de competidores como Digi. Estas compañías han logrado un crecimiento agresivo basándose en precios bajos, apoyándose preci",
+      "fuente": "Finanzas.com",
+      "url": "https://www.finanzas.com/ibex-35/iag-tres-riesgos-pueden-frustrar-recuperacion-2027.html"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titular": "El dilema de la Inteligencia Artificial: ¿inversión rentable o burbuja de gasto?",
+      "resumen": "La euforia por la inteligencia artificial (IA) se enfrenta a una prueba de realidad tras publicarse que OpenAI estaría operando con ingresos anualizados cerca de un 20% por debajo de sus objetivos internos. Esta cifra ha reabierto un debate financiero fundamental: si el crecimiento de los ingresos del sector es suficiente para justificar los tres billones de dólares que se espera que las grandes tecnológicas inviertan en centros de datos y chips durante los próximos tres años. Goldman Sachs plantea dos lecturas. La tesis optimista sugiere que el mercado se está reordenando; aunque OpenAI no al",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/bolsa/los-argumentos-alcistas-y-bajistas-para-las-acciones-de-ia-segun-goldman-sachs--24378056.html"
     }
   ]
 }
