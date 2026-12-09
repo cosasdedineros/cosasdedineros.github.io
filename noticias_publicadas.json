@@ -1896,6 +1896,41 @@
       "resumen": "La inteligencia artificial avanza a tal velocidad que sus propios creadores están poniendo límites preventivos. Anthropic, la firma responsable del modelo Claude, ha prohibido oficialmente que sus sistemas se utilicen para desarrollar métodos que permitan romper las técnicas de cifrado actuales. La decisión llega tras descubrir, junto a OpenAI, que la IA avanzada posee una capacidad matemática creciente que, en manos equivocadas, podría comprometer la seguridad de las comunicaciones bancarias, datos personales y comunicaciones gubernamentales. Es importante matizar que esto no es una respuesta",
       "fuente": "Bolsamanía",
       "url": "https://www.bolsamania.com/noticias/empresas/anthropic-prohibe-claude-romper-sistemas-cifrado--24417592.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "La tecnología vuelve a temblar: Bankinter pide cautela mientras el mercado digiere los líos de Nvidia y OpenAI",
+      "resumen": "El sector tecnológico está pasando por un momento de digestión pesada. Bankinter ha advertido esta semana que, aunque la inteligencia artificial sigue siendo una apuesta ganadora a largo plazo, el entusiasmo inmediato se ha enfriado considerablemente. El motivo principal son los problemas de control interno que han obligado a Nvidia a retrasar sus cuentas, sumado a que OpenAI ha admitido unos ingresos inferiores a lo que el mercado esperaba. Para el inversor de a pie, esto significa volatilidad. Cuando las empresas tecnológicas más seguidas fallan en sus plazos o sus previsiones, el mercado re",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/gurus-de-mercado/bankinter-ve-mas-volatilidad-en-tecnologia-y-mantiene-su-confianza-en-los-semiconductores--24417832.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "El IBEX 35 aguanta el tipo antes de la cita clave con la Reserva Federal",
+      "resumen": "El selectivo español se mueve estos días en un terreno de calma tensa, rondando los 19.500 puntos. Mientras los inversores esperan a que la Reserva Federal (Fed) mueva ficha hoy sobre los tipos de interés, el mercado español se apoya en valores que ofrecen estabilidad, como Indra, Enagás o Telefónica, desmarcándose un poco del vaivén tecnológico que sí está sufriendo Wall Street. ¿Por qué importa tanto la reunión de hoy? Porque los tipos de interés actúan como el termostato de la economía. Si la Fed decide subirlos —como se descuenta que hará, situándolos en el rango del 4,00%-4,25%—, el coste",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/bolsa/el-ibex-35-sube-un-031-y-se-acerca-a-los-19500-puntos-antes-de-la-fed--24417822.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "Santander despeja el horizonte en Brasil y convence a los analistas",
+      "resumen": "A veces, las malas noticias se convierten en oportunidades si se gestionan bien. Es lo que está ocurriendo con el Banco Santander y su exposición a Brasil, que ha sido un dolor de cabeza constante para los inversores. Sin embargo, UBS ha publicado un informe sugiriendo que lo peor de la incertidumbre política en el país sudamericano podría haber pasado, lo que ha impulsado la confianza en el banco español. Para entender por qué esto es relevante: Brasil representa una parte importante del negocio de Santander, pero el banco ha logrado reducir su peso en las cuentas globales, que caerá hasta el",
+      "fuente": "Finanzas.com",
+      "url": "https://www.finanzas.com/ibex-35/santander-encuentra-gasolina-brasil.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "Cambio de Gobierno en España: qué significa para las empresas públicas",
+      "resumen": "Tras las elecciones, España se prepara para una renovación en la cúpula de unas 50 empresas y organismos donde el Estado tiene una participación. Esto incluye gigantes como Telefónica, Indra, Aena, Enagás y Redeia. Es un movimiento clásico de cada legislatura que, en esta ocasión, se espera con particular atención debido a los retos estratégicos que enfrentan estas compañías. ¿Por qué es importante esto financieramente? Porque cuando el Estado es accionista mayoritario o tiene un peso relevante, la dirección estratégica de la empresa está intrínsecamente ligada a la visión del Gobierno. Por ej",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/empresas/2026/12/09/nuevo-gobierno-pp-enfila-50-puestos-empresas.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "Samsung pisa el acelerador en IA: compra Modexus por 14.500 millones",
+      "resumen": "Samsung Electronics ha dado un golpe sobre la mesa con la adquisición de la estadounidense Modexus Solutions por 14.500 millones de dólares. Se trata de la mayor compra en el extranjero realizada por una empresa surcoreana, y su objetivo es claro: liderar el mercado de refrigeración para centros de datos de inteligencia artificial. ¿Por qué una empresa de tecnología necesita comprar una firma de refrigeración? La inteligencia artificial no es solo software; es un hardware masivo que consume una cantidad ingente de energía y genera un calor extremo. Si no tienes una infraestructura eficiente pa",
+      "fuente": "Bolsamanía",
+      "url": "https://www.bolsamania.com/noticias/empresas/samsung-electronics-acuerda-comprar-modexus-14500-millones-dolares--24417242.html"
     }
   ]
 }
