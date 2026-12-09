@@ -1861,6 +1861,41 @@
       "resumen": "Estamos viviendo una fiebre por la inteligencia artificial (IA) que muchos comparan con la burbuja de las empresas tecnológicas de los años 90 (las 'puntocom'). ¿Estamos realmente ante un desastre inminente? Un estudio reciente que ha analizado 170 años de prensa económica sugiere que, aunque las alertas de burbuja son muy comunes, su intensidad actual es inusualmente alta: uno de los modelos situó en septiembre la probabilidad de estar ante una burbuja en el 97%. ¿Por qué importa esto? Porque el estudio muestra que estas advertencias suelen adelantarse meses o incluso años al momento en que e",
       "fuente": "Bolsamanía",
       "url": "https://www.bolsamania.com/noticias/mercados/avecina-gran-desplome-bursatil-revelan-170-anos-historia--24333576.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "La Fed decide hoy: el mercado espera una subida de tipos y busca pistas para 2027",
+      "resumen": "La Reserva Federal (Fed) afronta este miércoles su última reunión del año, con los inversores dando prácticamente por hecho que el banco central elevará los tipos de interés en 25 puntos básicos, situándolos en la horquilla del 4,00%-4,25%. Sin embargo, más allá de este movimiento ya asumido, el verdadero interés reside en la hoja de ruta para 2027. Los futuros sobre los fondos federales sugieren que el mercado anticipa dos subidas adicionales antes de mediados del próximo año. La gran pregunta es si las nuevas proyecciones económicas y el gráfico de puntos de la Fed —el mapa donde cada miembr",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/economia/el-mercado-da-por-hecha-la-subida-de-la-fed-y-descuenta-otras-dos-hasta-junio-de-2027--24416862.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "La banca española refuerza sus defensas ante las nuevas amenazas de la IA",
+      "resumen": "Santander, BBVA y CaixaBank están acelerando sus inversiones en ciberseguridad tras la irrupción de modelos avanzados de inteligencia artificial, como Claude Mythos, capaces de identificar y explotar vulnerabilidades en sistemas informáticos antes ocultas. Ante el riesgo de que estas herramientas puedan ser usadas por ciberdelincuentes para acceder a datos privados, el Banco Central Europeo (BCE) ha instado a las entidades a retener parte de sus beneficios actuales —en un momento de alta rentabilidad— para destinarlos a modernizar sus defensas. La amenaza es doble: por un lado, la IA ayuda a d",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/empresas/banca/2026/12/09/santander-bbva-caixabank-blindan-riesgos-destapados-ia-anthropic.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "Volkswagen ajusta su plan de futuro: recortará 15.000 empleos y rebaja sus previsiones",
+      "resumen": "El sector del automóvil en Europa atraviesa una etapa crítica, y Volkswagen no es ajeno a esta realidad. El gigante automovilístico ha anunciado un plan para reducir su plantilla en 15.000 puestos de trabajo, una medida drástica para afrontar la fuerte competencia global y el complejo cambio hacia el vehículo eléctrico de batería. Este recorte se llevará a cabo principalmente mediante salidas voluntarias y programas de jubilación parcial en Alemania, afectando sobre todo a las marcas Volkswagen y Audi. La decisión viene acompañada de una rebaja en sus previsiones financieras para el ejercicio ",
+      "fuente": "Bolsamanía",
+      "url": "https://www.bolsamania.com/noticias/empresas/volkswagen-rebaja-prevision-ingresos-planea-recortar-15000-empleos--24417566.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "Orange y Vodafone reactivan la creación de una sociedad conjunta de red móvil",
+      "resumen": "Orange y Vodafone España han vuelto a sentarse a negociar la creación de una empresa mayorista de infraestructura móvil, conocida en el sector como 'RANco'. Este movimiento busca integrar las redes de acceso radio de ambos operadores en una sociedad independiente. A diferencia de su anterior proyecto conjunto, PremiumFiber —que nació fundamentalmente para monetizar activos y reducir deuda—, este nuevo intento responde a una necesidad puramente operativa: ahorrar costes significativos. La integración permitiría a ambas telecos compartir equipos de radio, estaciones base y sistemas de transmisió",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/09/orange-vodafone-negocian-fusionar-redes-moviles.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titular": "Anthropic prohíbe usar su IA Claude para romper sistemas de cifrado",
+      "resumen": "La inteligencia artificial avanza a tal velocidad que sus propios creadores están poniendo límites preventivos. Anthropic, la firma responsable del modelo Claude, ha prohibido oficialmente que sus sistemas se utilicen para desarrollar métodos que permitan romper las técnicas de cifrado actuales. La decisión llega tras descubrir, junto a OpenAI, que la IA avanzada posee una capacidad matemática creciente que, en manos equivocadas, podría comprometer la seguridad de las comunicaciones bancarias, datos personales y comunicaciones gubernamentales. Es importante matizar que esto no es una respuesta",
+      "fuente": "Bolsamanía",
+      "url": "https://www.bolsamania.com/noticias/empresas/anthropic-prohibe-claude-romper-sistemas-cifrado--24417592.html"
     }
   ]
 }
