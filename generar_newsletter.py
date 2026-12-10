@@ -615,6 +615,8 @@ for intento in range(1, 7):
             f"Esperando {espera} segundos..."
         )
 
+        time.sleep(espera)
+
 
 if not respuesta.text:
     raise RuntimeError("Gemini ha devuelto una respuesta vacía.")
