@@ -556,9 +556,14 @@ No incluyas explicaciones, comentarios ni bloques Markdown fuera del JSON:
 No inventes identificadores. Utiliza los ID de los artículos originales.
 """
 
+import time
+from google.genai import errors
+
 print("\nEnviando noticias a Gemini...")
 
-for intento in range(1, 6):
+respuesta = None
+
+for intento in range(1, 7):
     try:
         respuesta = cliente.models.generate_content(
             model=MODELO,
@@ -574,21 +579,25 @@ for intento in range(1, 6):
             )
         )
 
+        print(f"Gemini ha respondido correctamente (intento {intento}).")
         break
 
-    except Exception as e:
-        if intento == 5:
+    except errors.APIError as e:
+        if e.code not in (429, 500, 502, 503, 504):
             raise
 
-        espera = intento * 15
+        if intento == 6:
+            raise
+
+        espera = 15 * (2 ** (intento - 1))
 
         print(
-            f"Gemini no está disponible. "
-            f"Intento {intento}/5. "
-            f"Nuevo intento en {espera} segundos."
+            f"Error {e.code} de Gemini. "
+            f"Intento {intento}/6. "
+            f"Esperando {espera} segundos..."
         )
 
-        time.sleep(espera)
+
 if not respuesta.text:
     raise RuntimeError("Gemini ha devuelto una respuesta vacía.")
 
