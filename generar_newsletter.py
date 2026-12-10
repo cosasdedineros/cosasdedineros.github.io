@@ -390,8 +390,26 @@ if not api_key:
 
 cliente = genai.Client(api_key=api_key)
 
+# Reducir candidatas para evitar superar el límite de tokens de Gemini.
+candidatas_gemini = []
+grupos_seleccionados = {}
+
+for noticia in candidatas:
+    grupo = noticia["grupo"]
+
+    if grupos_seleccionados.get(grupo, 0) >= 2:
+        continue
+
+    candidatas_gemini.append(noticia)
+    grupos_seleccionados[grupo] = grupos_seleccionados.get(grupo, 0) + 1
+
+    if len(candidatas_gemini) >= 16:
+        break
+
+print(f"Noticias enviadas a Gemini: {len(candidatas_gemini)}")
+
 noticias_texto = json.dumps(
-    candidatas,
+    candidatas_gemini,
     ensure_ascii=False
 )
 
