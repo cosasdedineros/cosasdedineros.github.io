@@ -577,8 +577,7 @@ No inventes identificadores. Utiliza los ID de los artículos originales.
 # Modelos a probar, en orden. Si uno está saturado, pasa al siguiente.
 MODELOS = [
     MODELO,
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
 ]
 REINTENTOS_POR_MODELO = 2
 
@@ -606,6 +605,10 @@ for modelo in MODELOS:
             print(f"Gemini ha respondido con {modelo} (intento {intento}).")
             break
         except errors.APIError as e:
+            if e.code == 404:
+                print(f"{modelo} no existe o no está disponible. Salto al siguiente.")
+                ultimo_error = e
+                break
             if e.code not in (429, 500, 502, 503, 504):
                 raise
             ultimo_error = e
