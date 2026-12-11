@@ -13,7 +13,7 @@ from urllib.parse import urljoin, urlparse, urldefrag
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from google import genai
-from google.genai import types
+from google.genai import types, errors
 
 
 # =====================================================
@@ -574,48 +574,54 @@ No incluyas explicaciones, comentarios ni bloques Markdown fuera del JSON:
 No inventes identificadores. Utiliza los ID de los artículos originales.
 """
 
-import time
-from google.genai import errors
+# Modelos a probar, en orden. Si uno está saturado, pasa al siguiente.
+MODELOS = [
+    MODELO,
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+]
+REINTENTOS_POR_MODELO = 2
+
+prompt = (
+    instrucciones
+    + "\n\nHISTORIAL DE NOTICIAS PUBLICADAS EN LOS ÚLTIMOS 7 DÍAS:\n"
+    + historial_texto
+    + "\n\nNOTICIAS CANDIDATAS:\n"
+    + noticias_texto
+)
 
 print("\nEnviando noticias a Gemini...")
 
 respuesta = None
+ultimo_error = None
 
-for intento in range(1, 7):
-    try:
-        respuesta = cliente.models.generate_content(
-            model=MODELO,
-            contents=(
-                instrucciones
-                + "\n\nHISTORIAL DE NOTICIAS PUBLICADAS EN LOS ÚLTIMOS 7 DÍAS:\n"
-                + historial_texto
-                + "\n\nNOTICIAS CANDIDATAS:\n"
-                + noticias_texto
-            ),
-            config=types.GenerateContentConfig(
-                max_output_tokens=12000
+for modelo in MODELOS:
+    for intento in range(1, REINTENTOS_POR_MODELO + 1):
+        try:
+            respuesta = cliente.models.generate_content(
+                model=modelo,
+                contents=prompt,
+                config=types.GenerateContentConfig(max_output_tokens=12000),
             )
-        )
-
-        print(f"Gemini ha respondido correctamente (intento {intento}).")
+            print(f"Gemini ha respondido con {modelo} (intento {intento}).")
+            break
+        except errors.APIError as e:
+            if e.code not in (429, 500, 502, 503, 504):
+                raise
+            ultimo_error = e
+            espera = 10 * intento
+            print(
+                f"Error {e.code} en {modelo}. "
+                f"Intento {intento}/{REINTENTOS_POR_MODELO}. "
+                f"Esperando {espera}s..."
+            )
+            time.sleep(espera)
+    if respuesta:
         break
+    print(f"{modelo} no disponible, probando el siguiente...")
 
-    except errors.APIError as e:
-        if e.code not in (429, 500, 502, 503, 504):
-            raise
-
-        if intento == 6:
-            raise
-
-        espera = 15 * (2 ** (intento - 1))
-
-        print(
-            f"Error {e.code} de Gemini. "
-            f"Intento {intento}/6. "
-            f"Esperando {espera} segundos..."
-        )
-
-        time.sleep(espera)
+if respuesta is None:
+    raise ultimo_error
 
 
 if not respuesta.text:
