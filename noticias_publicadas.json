@@ -1931,6 +1931,34 @@
       "resumen": "Samsung Electronics ha dado un golpe sobre la mesa con la adquisición de la estadounidense Modexus Solutions por 14.500 millones de dólares. Se trata de la mayor compra en el extranjero realizada por una empresa surcoreana, y su objetivo es claro: liderar el mercado de refrigeración para centros de datos de inteligencia artificial. ¿Por qué una empresa de tecnología necesita comprar una firma de refrigeración? La inteligencia artificial no es solo software; es un hardware masivo que consume una cantidad ingente de energía y genera un calor extremo. Si no tienes una infraestructura eficiente pa",
       "fuente": "Bolsamanía",
       "url": "https://www.bolsamania.com/noticias/empresas/samsung-electronics-acuerda-comprar-modexus-14500-millones-dolares--24417242.html"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titular": "La subida de tipos de la Fed asusta a Wall Street y encarece la deuda de la inteligencia artificial",
+      "resumen": "Wall Street ha sufrido su peor sesión en más de un mes. El índice Dow Jones se desplomó un 3,13% y perdió más de 1.500 puntos, mientras que el S&P 500 cedió un 2,91% y el Nasdaq un 3,03%. Este batacazo llega un día después de que la Reserva Federal subiera los tipos de interés y dejara caer que podría seguir subiéndolos en 2027. Para entender por qué esto importa tanto, hay que mirar cómo funciona la financiación. Cuando los bancos centrales suben los tipos, sube el precio del dinero. Para una empresa, pedir prestado para construir fábricas o centros de datos se vuelve mucho más caro. El merca",
+      "fuente": "Capital Bolsa",
+      "url": "https://www.bolsamania.com/capitalbolsa/noticias/economia/se-ha-pasado-la-fed-la-deuda-ligada-a-la-ia-empieza-a-acusar-la-subida-de-tipos--24446668.html"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titular": "Santander remodela su negocio en Estados Unidos con Openbank y busca una rentabilidad del 18%",
+      "resumen": "Banco Santander está dando un vuelco a su estrategia en Estados Unidos para solucionar uno de sus problemas históricos: la dependencia de fuentes de financiación caras. Tradicionalmente, el negocio del banco al otro lado del Atlántico se ha centrado en los préstamos para la compra de coches y créditos al consumo. Son actividades que dejan buenos márgenes, pero que exigen mucho dinero constante para prestar, un dinero que no siempre conseguía captar directamente a través de depósitos de clientes. Para corregir este desequilibrio, el banco ha puesto en marcha Openbank en territorio estadounidens",
+      "fuente": "Finanzas.com",
+      "url": "https://www.finanzas.com/ibex-35/santander-11-000-estan-cambiando-historia-eeuu.html"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titular": "Jubilarse antes de tiempo en 2027: cuánto te puede costar y cómo la subida de las pensiones mitiga el golpe",
+      "resumen": "Adelantar la jubilación es una opción muy tentadora cuando uno ya está cansado de trabajar, pero la Seguridad Social aplica recortes permanentes en la pensión por cada mes que te retires antes de la edad legal. De forma general, jubilarse antes de tiempo puede suponer un hachazo de hasta el 21% en tu paga mensual, dependiendo de los años que hayas cotizado y del tiempo exacto que adelantes el retiro. Para que te hagas una idea de cómo funciona la tijera, si decides jubilarte seis meses antes de lo que te correspondería, la penalización oscila entre el 3,45% y el 4%. Si el adelanto es de un año",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/10/jubilacion-anticipada-2027-costarle-400-euros-mes-pension.html"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titular": "La mutualidad militar lanza de urgencia un nuevo concurso de salud tras quedar desierta la anterior puja",
+      "resumen": "El Instituto Social de las Fuerzas Armadas (Isfas), conocido popularmente como la Muface de los militares, ha tenido que mover ficha con urgencia para garantizar la asistencia sanitaria de sus 550.000 integrantes, que incluyen tanto al Ejército como a la Guardia Civil. El Consejo de Ministros ha aprobado una mejora en las condiciones económicas, elevando la prima ofertada hasta los 659 millones de euros, lo que supone un incremento del 8,2% respecto a los 609 millones de la convocatoria anterior. Para entender por qué se ha llegado a este punto, hay que recordar que la puja precedente quedó co",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/empresas/seguros/2026/12/11/muface-militares-ofrece-659-millones-adeslas-asisa-seguro-salud.html"
     }
   ]
 }
