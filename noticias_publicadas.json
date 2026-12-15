@@ -2169,6 +2169,48 @@
       "resumen": "Tras el fallecimiento de Warren Buffett a los 96 años, los detalles de su testamento han revelado una faceta poco conocida del legendario inversor: su generosidad hacia su entorno laboral y personal. Más allá de destinar el 99% de su inmensa fortuna, valorada en unos 157.800 millones de dólares, a causas benéficas y fundaciones, Buffett dejó un gesto especial hacia su equipo. Dos docenas de sus empleados, desde su asistente personal hasta el director financiero, recibirán legados millonarios. Incluso los empleados de su sede central recibirán al menos 100.000 dólares cada uno, un detalle poco ",
       "fuente": "Expansión",
       "url": "https://www.expansion.com/mercados/2026/12/14/buffett-incluye-testamento-empleados.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "titular": "La persistencia de la inflación en EE. UU. y las dudas sobre la inteligencia artificial frenan al IBEX 35",
+      "resumen": "El IBEX 35 volvió a tropezar en su camino y cerró la sesión con una caída del 0,74%, situándose en los 18.878 puntos. Esta bajada forma parte de una racha negativa generalizada en las principales plazas europeas, donde el DAX alemán retrocedió un 0,8% y el CAC 40 francés se dejó un 1%. Los inversores miran con lupa los datos que llegan desde Estados Unidos, donde la inflación sigue dando sorpresas desagradables. Aunque los precios de la energía han dado un respiro, la llamada inflación subyacente —el indicador que deja a un lado los componentes más volátiles como la energía y los alimentos fre",
+      "fuente": "Finanzas.com",
+      "url": "https://www.finanzas.com/ibex-35/ibex-35-acelera-caida-aleja-19-000-puntos.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "titular": "Una aseguradora de bonos se desploma un 25% y enciende las alertas en Wall Street",
+      "resumen": "Los mercados financieros miran con atención a Assured Guaranty, una de las mayores aseguradoras de bonos del mundo, cuyas acciones se han desplomado un 25% en apenas cinco meses, pasando de cotizar a 85,48 dólares a rondar los 63,98 dólares. Para entender la magnitud de este movimiento, hay que comprender qué hace exactamente esta compañía: su negocio consiste en garantizar a los inversores que cobrarán los intereses y recuperarán el dinero prestado si los emisores de esos bonos quiebran o no pueden pagar. La relevancia de esta caída radica en el paralelismo histórico que algunos analistas ven",
+      "fuente": "Finanzas.com",
+      "url": "https://www.finanzas.com/mercados/senal-alarma-wall-street-recuerda-caida-lehman-brothers.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "titular": "Nuek, la filial de pagos de Indra, sufre un ciberataque en sus servidores",
+      "resumen": "Nuek, la compañía tecnológica especializada en pagos digital perteneciente a Minsait y al grupo Indra, ha sufrido un incidente de ciberseguridad en determinados servidores de su plataforma que dejó temporalmente sin servicio a varios de sus clientes corporativos. El suceso se produce en un momento especialmente delicado para el sector, pocas horas después de que Redsys, la infraestructura de pagos de la banca española, reconociera también un ataque que afectó a miles de tarjetas. Ante la detección del fallo, la compañía activó de inmediato sus protocolos de seguridad, lo que incluyó la interru",
+      "fuente": "Cinco Días",
+      "url": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "titular": "Banco Santander rebaja un 15% los despidos en sus filiales tecnológicas y ofrece prejubilaciones",
+      "resumen": "Banco Santander ha movido ficha en las negociaciones con los sindicatos sobre el Expediente de Regulación de Empleo en sus filiales tecnológicas en España. En la última reunión, la entidad presidida por Ana Botín redujo la cifra inicial de afectados en un 15%, pasando de los 2.308 puestos de trabajo previstos inicialmente a 1.952 empleados en las sociedades Santander Digital Services, Gravity y Santander Global Technologies and Operations, un ajuste que afectará a cerca del 30% de la plantilla conjunta en estas áreas. Junto a la rebaja en el número de salidas, el banco ha puesto sobre la mesa ",
+      "fuente": "Cinco Días",
+      "url": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-reduce-el-ere-en-sus-filiales-tecnologicas-a-1952-empleados-un-15-menos.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "titular": "El Gobierno aprueba una subida del 3,5% en las pensiones para 2027 que elevará el coste público",
+      "resumen": "El Consejo de Ministros ha dado luz verde a la revalorización general del 3,5% para las pensiones contributivas de cara a 2027, una medida vinculada a la evolución del IPC que se aplicará desde el próximo 1 de enero. Esta subida, una de las más elevadas de los últimos años, afectará a más de 10,5 millones de prestaciones en toda España y se completará con incrementos aún mayores, de entre el 8,8% y el 14,2%, para las pensiones mínimas y no contributivas. Financieramente, la medida tendrá un impacto muy significativo en las cuentas públicas. El desembolso total para hacer frente a estas prestac",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "titular": "Redsys abortó un ciberataque durante el Black Friday que expuso datos de medio millón de tarjetas",
+      "resumen": "La compañía española Redsys, encargada de gestionar los pagos de la gran mayoría de las entidades financieras del país, detectó y neutralizó el pasado 30 de noviembre, en plena jornada de compras del Black Friday, un intento de fraude cibernético que afectó a aproximadamente medio millón de tarjetas de crédito y débito. El ataque informático se produjo en operaciones realizadas a través de internet donde los compradores introducían manualmente los datos de sus tarjetas. Durante unas horas, los ciberdelincuentes lograron exponer información sensible como los números de identificación, la fecha ",
+      "fuente": "Expansión",
+      "url": "https://www.expansion.com/empresas/banca/2026/12/14/redsys-sufrio-incidente-seguridad-pleno-black-friday-afecto-500-000-tarjetas.html"
     }
   ]
 }
