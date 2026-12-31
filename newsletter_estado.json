@@ -144,6 +144,7 @@
     "tarde": true
   },
   "2026-12-31": {
-    "manana": true
+    "manana": true,
+    "tarde": true
   }
 }
