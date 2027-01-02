@@ -150,5 +150,8 @@
   "2027-01-01": {
     "manana": true,
     "tarde": true
+  },
+  "2027-01-02": {
+    "manana": true
   }
 }
